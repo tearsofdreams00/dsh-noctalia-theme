@@ -1,0 +1,3 @@
+- insert:
+    - id: noctalia-theme
+      name: '@local/noctalia-theme'
