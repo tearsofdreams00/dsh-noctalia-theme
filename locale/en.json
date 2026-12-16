@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Noctalia theme sync",
+    "description": "Automatically applies the active Noctalia color theme (wallpaper, community, custom, or built-in palette) to DeepSeek Harness and follows later palette changes. Requires a running Noctalia session; the plugin page shows the current sync status."
+  }
+}
