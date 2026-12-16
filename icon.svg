@@ -1,0 +1,16 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="noctalia-theme-body" x1="7" y1="7" x2="29" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7D9BF7"/>
+      <stop offset="1" stop-color="#9B7DE5"/>
+    </linearGradient>
+    <mask id="noctalia-theme-cutout" maskUnits="userSpaceOnUse" x="0" y="0" width="36" height="36">
+      <rect width="36" height="36" fill="#fff"/>
+      <circle cx="16.7" cy="21" r="2.6" fill="#000"/>
+    </mask>
+  </defs>
+  <path d="M18 5.5C10.9 5.5 5.5 10.7 5.5 17.4C5.5 24 10.9 29.3 17.4 29.3C19.5 29.3 20.7 28.2 20.7 26.8C20.7 25.7 20 24.9 20 23.7C20 22.3 21.2 21.3 22.7 21.3H25.4C28.5 21.3 30.5 19.2 30.5 16.2C30.5 10.3 25.1 5.5 18 5.5Z" fill="url(#noctalia-theme-body)" mask="url(#noctalia-theme-cutout)"/>
+  <circle cx="11.4" cy="13.8" r="1.75" fill="#F1B8CE"/>
+  <circle cx="17.6" cy="11.1" r="1.75" fill="#F2D58D"/>
+  <circle cx="23.3" cy="12.8" r="1.75" fill="#8FD6CE"/>
+</svg>
